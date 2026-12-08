@@ -1,37 +1,50 @@
-import htmlIcon from '../assets/images/html-5.svg';
-import cssIcon from '../assets/images/css-3.svg';
-import jsIcon from '../assets/images/javascript.svg';
-import reactIcon from '../assets/images/react.svg';
-import nodejsIcon from '../assets/images/nodejs.svg';
-import expressIcon from '../assets/images/express.svg';
-import gitIcon from '../assets/images/git.svg';
-import tailwindIcon from '../assets/images/tailwindcss.svg';
-import mongodb from '../assets/images/mongodb.svg';
-import TechIcon from './TechIcon';
 import { motion } from 'motion/react';
-const TechStack = () => {
-  const techStack = [
-    { name: 'HTML', img: htmlIcon, delay: 0 },
-    { name: 'CSS', img: cssIcon, delay: 0.1 },
-    { name: 'Javascript', img: jsIcon, delay: 0.3 },
-    { name: 'React', img: reactIcon, delay: 0.8 },
-    { name: 'NodeJS', img: nodejsIcon, delay: 0.9 },
-    { name: 'Express', img: expressIcon, delay: 0.4 },
-    { name: 'Git', img: gitIcon, delay: 0.7 },
-    { name: 'Tailwind', img: tailwindIcon, delay: 0.6 },
-    { name: 'Mongodb', img: mongodb, delay: 0.5 },
-  ];
+import TechIcon from './TechIcon';
+import typescript from '../assets/images/typescript.svg';
+import javascript from '../assets/images/javascript.svg';
+import python from '../assets/images/python.svg';
+import react from '../assets/images/react.svg';
+import nextjs from '../assets/images/nextjs.svg';
+import tailwind from '../assets/images/tailwindcss.svg';
+import fastapi from '../assets/images/fastapi.svg';
+import nodejs from '../assets/images/nodejs.svg';
+import express from '../assets/images/express.svg';
+import sqlServer from '../assets/images/sql-server.svg';
+import mongodb from '../assets/images/mongodb.svg';
+import playwright from '../assets/images/playwright.svg';
+import azure from '../assets/images/azure.svg';
+import docker from '../assets/images/docker.svg';
+import githubActions from '../assets/images/github-actions.svg';
 
+const techStack = [
+  { name: 'TypeScript', img: typescript },
+  { name: 'JavaScript', img: javascript },
+  { name: 'Python', img: python },
+  { name: 'React', img: react },
+  { name: 'Next.js', img: nextjs, invert: true },
+  { name: 'Tailwind', img: tailwind },
+  { name: 'FastAPI', img: fastapi },
+  { name: 'Node.js', img: nodejs },
+  { name: 'Express', img: express },
+  { name: 'SQL Server', img: sqlServer },
+  { name: 'MongoDB', img: mongodb },
+  { name: 'Playwright', img: playwright },
+  { name: 'Azure', img: azure },
+  { name: 'Docker', img: docker },
+  { name: 'GitHub Actions', img: githubActions },
+];
+
+const TechStack = () => {
   return (
-    <div className="grid grid-cols-3 gap-5">
+    <div className="grid grid-cols-3 gap-3 sm:gap-4">
       {techStack.map((tech, index) => (
         <motion.div
-          key={index}
+          key={tech.name}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 1, delay: 1 + tech.delay }} // optional staggered effect
+          transition={{ duration: 0.8, delay: 0.4 + index * 0.05 }}
         >
-          <TechIcon techName={tech.name} img={tech.img} />
+          <TechIcon techName={tech.name} img={tech.img} invert={tech.invert} />
         </motion.div>
       ))}
     </div>

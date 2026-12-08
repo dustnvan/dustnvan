@@ -12,12 +12,12 @@ const Media = () => {
       >
         <ul className="flex flex-col gap-10">
           <li className="text-air-blue hover:text-melon cursor-pointer transition-colors duration-300">
-            <a href="https://github.com/dustnvan" target="_blank">
+            <a href="https://github.com/dustnvan" target="_blank" aria-label="GitHub">
               <Github width={30} height={30} />
             </a>
           </li>
           <li className="text-air-blue hover:text-melon cursor-pointer transition-colors duration-300">
-            <a href="https://www.linkedin.com/in/dustinnvan/" target="_blank">
+            <a href="https://www.linkedin.com/in/dustnvan/" target="_blank" aria-label="LinkedIn">
               <LinkedIn width={30} height={30} />
             </a>
           </li>
@@ -30,12 +30,12 @@ const Media = () => {
       <div className="block xl:hidden my-20 w-full">
         <ul className="flex justify-center gap-10">
           <li className="text-air-blue hover:text-melon cursor-pointer transition-colors duration-300">
-            <a href="https://github.com/dustnvan" target="_blank">
+            <a href="https://github.com/dustnvan" target="_blank" aria-label="GitHub">
               <Github width={30} height={30} />
             </a>
           </li>
           <li className="text-air-blue hover:text-melon cursor-pointer transition-colors duration-300">
-            <a href="https://www.linkedin.com/in/dustinnvan/" target="_blank">
+            <a href="https://www.linkedin.com/in/dustnvan/" target="_blank" aria-label="LinkedIn">
               <LinkedIn width={30} height={30} />
             </a>
           </li>

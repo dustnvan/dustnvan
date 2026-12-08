@@ -1,39 +1,45 @@
 import TechStack from '../components/TechStack';
 import { motion } from 'motion/react';
 
+const buttonClass =
+  'relative overflow-hidden p-3 border border-melon text-melon font-semibold group rounded-lg';
+
+const ButtonLink = ({ children, ...props }) => (
+  <a className={buttonClass} {...props}>
+    <span className="relative z-10 transition-all duration-300 group-hover:text-black">
+      {children}
+    </span>
+    <span className="absolute left-0 top-0 h-full w-0 bg-melon transition-all duration-300 ease-in-out group-hover:w-full"></span>
+  </a>
+);
+
 const HomePage = () => {
   return (
-    <section className="h-screen pt-10 xl:pt-50">
-      <div className="flex justify-center gap-10 xl:gap-0 xl:justify-between items-center xl:flex-row flex-col">
+    <section className="min-h-screen py-10 flex items-center justify-center">
+      <div className="w-full flex justify-center gap-10 xl:justify-between items-center xl:flex-row flex-col">
         <motion.div
           className="max-w-4xl"
           initial={{ opacity: 0, x: '-100%' }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ type: 'ease', duration: 1 }}
+          transition={{ duration: 1 }}
         >
-          <h1 className="text-uranian-blue text-5xl  lg:text-7xl font-bold mb-1 x:mb-3">
+          <h1 className="text-uranian-blue text-5xl lg:text-7xl font-bold mb-1 xl:mb-3">
             Dustin Van
           </h1>
-          <h1 className="text-air-blue text-3xl lg:text-5xl lg:text-6xl font-bold mb-3 xl:mb-8">
+          <p className="text-air-blue text-3xl lg:text-5xl font-bold mb-3 xl:mb-8">
             Full Stack Developer
-          </h1>
-          <p className="text-air-blue max-w-lg text-lg ">
-            Shaping the web with thoughtful design and precise engineering. I
-            focus on accessibility and impact in every project I create.
           </p>
-          <button className="relative overflow-hidden p-3 border border-melon text-melon font-semibold group cursor-pointer rounded-lg mt-4 xl:mt-12">
-            <a
-              href="mailto:dustinvans7@gmail.com"
-              className="relative z-10 transition-all duration-300 group-hover:text-white"
-            >
+          <p className="text-air-blue max-w-lg text-lg">
+            I build full-stack web apps end to end, from the interface to the
+            API, database, and deployment.
+          </p>
+          <div className="flex gap-4 mt-6 xl:mt-12">
+            <ButtonLink href="mailto:dustinvans7@gmail.com">
               Get In Touch
-            </a>
-            <span className="absolute left-0 top-0 h-full w-0 bg-melon transition-all duration-300 ease-in-out group-hover:w-full"></span>
-          </button>
+            </ButtonLink>
+          </div>
         </motion.div>
-        <div className="">
-          <TechStack />
-        </div>
+        <TechStack />
       </div>
     </section>
   );
