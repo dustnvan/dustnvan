@@ -6,6 +6,7 @@ import elevateCode from '../assets/images/elevate-code.webp';
 const projects = [
   {
     name: 'USA Nails',
+    year: 2025,
     description:
       'Mobile-first appointment scheduler for a beauty salon: pick services, staff, and an open time slot',
     link: 'https://usa-nails.vercel.app/',
@@ -14,6 +15,7 @@ const projects = [
   },
   {
     name: 'ElevateCode',
+    year: 2025,
     description: 'Landing page for a software consulting company',
     link: 'https://elevate-code.vercel.app/',
     techStack: ['React', 'Tailwind'],

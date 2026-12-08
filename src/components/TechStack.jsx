@@ -7,10 +7,7 @@ import react from '../assets/images/react.svg';
 import nextjs from '../assets/images/nextjs.svg';
 import tailwind from '../assets/images/tailwindcss.svg';
 import fastapi from '../assets/images/fastapi.svg';
-import nodejs from '../assets/images/nodejs.svg';
-import express from '../assets/images/express.svg';
 import sqlServer from '../assets/images/sql-server.svg';
-import mongodb from '../assets/images/mongodb.svg';
 import playwright from '../assets/images/playwright.svg';
 import azure from '../assets/images/azure.svg';
 import docker from '../assets/images/docker.svg';
@@ -24,10 +21,7 @@ const techStack = [
   { name: 'Next.js', img: nextjs, invert: true },
   { name: 'Tailwind', img: tailwind },
   { name: 'FastAPI', img: fastapi },
-  { name: 'Node.js', img: nodejs },
-  { name: 'Express', img: express },
   { name: 'SQL Server', img: sqlServer },
-  { name: 'MongoDB', img: mongodb },
   { name: 'Playwright', img: playwright },
   { name: 'Azure', img: azure },
   { name: 'Docker', img: docker },

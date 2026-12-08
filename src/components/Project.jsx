@@ -2,7 +2,15 @@ import { motion } from 'motion/react';
 import { faAngleRight } from '@fortawesome/free-solid-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
-const Project = ({ name, description, link, number, techStack, image }) => {
+const Project = ({
+  name,
+  year,
+  description,
+  link,
+  number,
+  techStack,
+  image,
+}) => {
   return (
     <motion.a
       href={link}
@@ -24,6 +32,7 @@ const Project = ({ name, description, link, number, techStack, image }) => {
       />
       <h3 className="text-2xl font-semibold text-melon mt-4">
         {String(number).padStart(2, '0')} {name}
+        <span className="text-lg font-normal text-air-blue ml-3">{year}</span>
       </h3>
       <p className="text-lg text-air-blue my-2">{description}</p>
       <p className="text-air-blue my-2">Built with: {techStack.join(' · ')}</p>
